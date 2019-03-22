@@ -1,5 +1,5 @@
 1. Find PR that has a conflict
-2. Go to Sourcetree
+2. Open [Sourcetree](https://www.sourcetreeapp.com/), and open the MONDO repo in Sourcetree. 
 3. Find branch under REMOTES/origin
 4. Right click on the branch name, and checkout
 5. The branch now should appear under BRANCHES, along with the master branch
