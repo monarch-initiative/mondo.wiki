@@ -8,8 +8,9 @@
 8. If I get a warning message about conflicts, click OK
 9. Open mondo-edit.obo in a text editor (Sublime)
 10. Fix the issues - the issue so far has been that a new term was inserted in the wrong place. Search on <<< and find the issue. Reorder the terms and make sure each class is preceeded by [Term] and the IDs are in order.
-11. Go to Terminal
-12. Commands:  
+11. Save file.
+12. Go to Terminal
+13. Commands:  
 	`$ add mondo-edit.obo`  
 	`$ git status`  
 	`$ git commit`  
