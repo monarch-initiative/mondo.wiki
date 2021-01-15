@@ -29,3 +29,4 @@
 
 1. Commit all of the changed import and report files (ignore or discard diff files, change log)
 2. Email the Mondo users list with a cat or pet picture
+3. Copy the change log into the changes.md file: https://github.com/monarch-initiative/mondo/blob/master/Changes.md
